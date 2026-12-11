@@ -1248,3 +1248,22 @@ a.km-card:hover, a.km-card:focus-visible {
 .fj-case.is-done .fj-actions { display: none; }
 .fj-sub { margin: 18px 0 8px; color: var(--navy, #123b56); }
 .fj-todo { margin: 0 0 20px; padding-left: 20px; line-height: 1.8; color: var(--ink, #203746); }
+/* ===== หน้า "เริ่มขายของออนไลน์" (ใช้คลาส fj- ของหน้าแรกร่วมกัน ต้องมี CSS ชุด first-job อยู่ก่อน) ===== */
+#map-online-shop .fj-wrap { max-width: 860px; margin: 0 auto; padding: 24px 18px 56px; }
+#map-online-shop .fj-head h2 { margin: 18px 0 6px; color: var(--navy, #123b56); font-size: clamp(1.6rem, 4vw, 2.2rem); }
+#map-online-shop .fj-head p { margin: 0 0 18px; color: var(--muted, #647783); line-height: 1.7; max-width: 62ch; }
+.fj-sim select { margin: 0 8px; }
+/* ===== หน้า "ซื้อสินค้าและได้รับใบกำกับภาษี" (ใช้คลาส fj- ร่วมกับหน้าอื่น) ===== */
+#map-invoice .fj-wrap { max-width: 860px; margin: 0 auto; padding: 24px 18px 56px; }
+#map-invoice .fj-head h2 { margin: 18px 0 6px; color: var(--navy, #123b56); font-size: clamp(1.6rem, 4vw, 2.2rem); }
+#map-invoice .fj-head p { margin: 0 0 18px; color: var(--muted, #647783); line-height: 1.7; max-width: 62ch; }
+/* ===== หน้า "รับงานอิสระและมีรายได้หลายทาง" ===== */
+#map-freelance .fj-wrap { max-width: 860px; margin: 0 auto; padding: 24px 18px 56px; }
+#map-freelance .fj-head h2 { margin: 18px 0 6px; color: var(--navy, #123b56); font-size: clamp(1.6rem, 4vw, 2.2rem); }
+#map-freelance .fj-head p { margin: 0 0 18px; color: var(--muted, #647783); line-height: 1.7; max-width: 62ch; }
+.fj-note a { color: #1a6fa8; text-decoration: underline; }
+.fj-note a:hover { color: #0b4a5c; }
+/* ===== หน้า "เริ่มต้นประกอบธุรกิจ" ===== */
+#map-business .fj-wrap { max-width: 860px; margin: 0 auto; padding: 24px 18px 56px; }
+#map-business .fj-head h2 { margin: 18px 0 6px; color: var(--navy, #123b56); font-size: clamp(1.6rem, 4vw, 2.2rem); }
+#map-business .fj-head p { margin: 0 0 18px; color: var(--muted, #647783); line-height: 1.7; max-width: 62ch; }
